@@ -1,2 +1,2 @@
 # cursopython
-clase0404
+clase0402
